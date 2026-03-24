@@ -1141,6 +1141,8 @@ elif page == "🤖 ML Segmentation":
     from sklearn.preprocessing import StandardScaler
     from sklearn.metrics import silhouette_score
 
+import utils.transport
+import utils.session
     with st.spinner("Running K-Means segmentation..."):
         ps = df.groupby('Product_Code').agg(
             total=('Order_Demand', 'sum'),
